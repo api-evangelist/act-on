@@ -120,7 +120,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Act On Agentic Access](https://apis.io/agentic-access/act-on/act-on-agentic-access/)
+- [Act-On Agentic Access](https://apis.io/agentic-access/act-on/act-on-agentic-access/)
 
 #### JSON Schema (7)
 
@@ -153,10 +153,10 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Act On Custom Objects Service Overlay](https://apis.io/overlays/act-on/act-on-custom-objects-service-overlay/)
-- [Act On Oauth Overlay](https://apis.io/overlays/act-on/act-on-oauth-overlay/)
-- [Act On Raw Body Api Overlay](https://apis.io/overlays/act-on/act-on-raw-body-api-overlay/)
-- [Act On Rest Api Overlay](https://apis.io/overlays/act-on/act-on-rest-api-overlay/)
+- [Act-On Custom Objects Service Overlay](https://apis.io/overlays/act-on/act-on-custom-objects-service-overlay/)
+- [Act-On Oauth Overlay](https://apis.io/overlays/act-on/act-on-oauth-overlay/)
+- [Act-On Raw Body Api Overlay](https://apis.io/overlays/act-on/act-on-raw-body-api-overlay/)
+- [Act-On Rest Api Overlay](https://apis.io/overlays/act-on/act-on-rest-api-overlay/)
 
 #### Governance rules (1)
 
@@ -168,27 +168,34 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Act On Authentication](https://apis.io/security/act-on/act-on-authentication/)
-- [Act On Domain Security](https://apis.io/security/act-on/act-on-domain-security/)
-- [Act On Trust Center](https://apis.io/security/act-on/act-on-trust-center/)
+- [Act-On Authentication](https://apis.io/security/act-on/act-on-authentication/)
+- [Act-On Domain Security](https://apis.io/security/act-on/act-on-domain-security/)
+- [Act-On Trust Center](https://apis.io/security/act-on/act-on-trust-center/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Act On Scopes](https://apis.io/scopes/act-on/act-on-scopes/)
+- [Act-On Scopes](https://apis.io/scopes/act-on/act-on-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Act On Plans Pricing](https://apis.io/plans/act-on/act-on-plans-pricing/)
+- [Act-On Plans Pricing](https://apis.io/plans/act-on/act-on-plans-pricing/)
+- [Act-On Price Estimates](https://apis.io/plans/act-on/act-on-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Act On Rate Limits](https://apis.io/rate-limits/act-on/act-on-rate-limits/)
+- [Act-On Rate Limits](https://apis.io/rate-limits/act-on/act-on-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Act-On Finops](https://apis.io/finops/act-on/act-on-finops/)
 
 ## Where to find this API
 
@@ -208,18 +215,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 66.1** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 76.1** — exemplar · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
+| Discoverability | 83.9 |
 | Contract quality | 73.0 |
 | Contract governance | 22.0 |
-| Operational transparency | 89.5 |
-| Developer ergonomics | 55.4 |
-| Access clarity | 36.8 |
+| Operational transparency | 81.0 |
+| Developer ergonomics | 66.1 |
+| Access clarity | 70.2 |
 
-**Agent readiness 49.8** — agent-ready (gated down from agent-native)
+**Agent readiness 52.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -240,12 +247,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dry Run Mode | yes |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 31.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 39.2** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/act-on/](https://apis.io/providers/act-on/).
 
